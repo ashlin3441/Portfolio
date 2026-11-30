@@ -28,14 +28,13 @@ const About = () => {
 
       {/* Display a paragraph with information about the user's background and interests. */}
       <p className="mb-7">
-        Enthusiastic and driven software engineer with a passion for using technology to solve complex problems and build impactful solutions. With an academic background in Physics and a Master of Computer Applications (MCA), I bring strong analytical thinking, problem-solving skills, and a continuous learning mindset. I have experience in developing modern web applications and enjoy working across both frontend and backend development.
+        Full-Stack Software Engineer with experience developing and maintaining enterprise web applications using .NET Core, .NET MVC, 
+React, and TypeScript. Hands-on experience across frontend, backend, and REST APIs, including authentication and authorization 
+with a custom Identity Provider and OpenID Connect (OIDC). Contributed to application security remediation following penetration
+testing findings using Aikido, including API access-control fixes, CAPTCHA-based controls for business-required public endpoints, 
+and token validation involving IdP and audience claims. Experienced in production monitoring with Azure Application Insights and 
+KQL, and collaborative development using Azure DevOps, GitHub Enterprise, Augment Code, and GitHub Copilot.
 
-
-      </p>
-
-      {/* Display another paragraph about the user's interests and hobbies. */}
-      <p className="mb-5">
-        Currently, I am working as a Software Engineer at Cyncly. I’m always eager to expand my knowledge in emerging technologies, especially Machine Learning, Artificial Intelligence, Sound Engineering, and Light Designing. Outside of work, I enjoy gaming, movies, music, and exploring new ideas.
       </p>
     </motion.section>
   );
